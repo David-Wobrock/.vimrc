@@ -11,7 +11,7 @@ set hlsearch
 
 " Syntax coloring
 syntax on
-colorscheme darkblue
+colorscheme shine
 
 " Show relative line numbering
 set relativenumber
